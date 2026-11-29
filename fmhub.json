@@ -1,0 +1,11 @@
+{
+  "what": "A 70s funk effects pedal for VIBE FM: live guitar enters IN 1 and runs through gate, compressor, six-mode wah, drive, EQ, modulation, delay, reverb and a dual-rotor Leslie, with seven presets.",
+  "author": "Kester Simm",
+  "kinds": [
+    "other"
+  ],
+  "cheat": "https://github.com/kesi03/wah-wah/blob/master/wah-wah.cheat.html",
+  "image": "docs/card.png",
+  "color": "#FFA726",
+  "sounds": "none - all synthesised: the demo guitar is Karplus-Strong and the funk riff is generated; live input comes from IN 1 at runtime"
+}
